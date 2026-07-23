@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Abhinav Shrivastva</h1>
 <h3 align="center">A passionate Software Engineer having background in Data Science</h3>
 
-- 🔭 I’m currently working on [Gen AI + Full Stack Web Development Project.](https://github.com/abhinav00510/genAI_fullstack-webdevelopment)
+- 🔭 I’m currently working on **BIRAC E-YUVA Fellowship program under Govt. of India** as a *Full-Time Fullstack-IoT Intern*.
 
 - 🌱 I’m currently learning **MERN Stack**
 
